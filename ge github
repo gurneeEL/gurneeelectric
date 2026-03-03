@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+<meta name="theme-color" content="#0c1e3a"/>
+<title>Gurnee Electric | Licensed Electricians – Lake County, IL</title>
+<meta name="description" content="Gurnee Electric — Lake County&#39;s premier licensed electrical contractor. Residential, commercial &amp; industrial. Panel upgrades, 24/7 emergency. Serving Gurnee, Waukegan &amp; all Lake County, IL."/>
+<meta name="robots" content="index,follow"/>
+<link rel="canonical" href="https://www.gurneeelectric.com/"/>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"ElectricalContractor","name":"Gurnee Electric","telephone":"+12242845595","email":"gurnee.electric@icloud.com","address":{"@type":"PostalAddress","streetAddress":"101 Ambrogio Dr Unit G","addressLocality":"Gurnee","addressRegion":"IL","postalCode":"60031","addressCountry":"US"},"areaServed":"Lake County IL","openingHours":["Mo-Sa 08:00-17:00"],"aggregateRating":{"@type":"AggregateRating","ratingValue":"4.9"}}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,700&family=Inter:wght@300;400;600;700&display=swap"/>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,700&family=Inter:wght@300;400;600;700&display=swap" media="print" onload="this.media=&#39;all&#39;"/>
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,700&family=Inter:wght@300;400;600;700&display=swap"/></noscript>
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:'Inter',system-ui,-apple-system,sans-serif;background:#fff;color:#0c1e3a;max-width:430px;margin:0 auto;-webkit-font-smoothing:antialiased}
+:root{--navy:#0c1e3a;--navy-m:#142952;--gold:#b87b08;--gold-m:#d4920f;--gold-b:#f0b429;--gold-p:#fdf5e4;--off:#f9f8f6;--stone:#f2f0eb;--ts:#4a5568;--tm:#8a95a8;--border:#e2ddd6}
+
+@keyframes blink{0%,100%{opacity:1}50%{opacity:.25}}
+@keyframes fup{from{opacity:0;transform:translate3d(0,16px,0)}to{opacity:1;transform:translate3d(0,0,0)}}
+
+.ribbon{background:#fff;border-bottom:1px solid var(--border);padding:8px 18px;display:flex;justify-content:space-between;align-items:center;font-size:11px;color:var(--ts)}
+.ribbon-left{display:flex;align-items:center;gap:6px}
+.rdot{width:7px;height:7px;background:#22c55e;border-radius:50%;flex-shrink:0;animation:blink 2s ease-in-out infinite}
+.ribbon-hours{font-weight:500}.ribbon-sep{padding:0 3px;color:var(--border)}.ribbon-emerg{font-weight:700;color:var(--navy)}
+.ribbon a{color:var(--navy);text-decoration:none;font-weight:700;display:flex;align-items:center;gap:5px;font-size:11.5px;white-space:nowrap}
+
+header{background:#fff;padding:11px 18px;display:flex;align-items:center;justify-content:space-between;position:sticky;top:0;z-index:200;border-bottom:1px solid var(--border);box-shadow:0 1px 12px rgba(12,30,58,.07);transform:translateZ(0)}
+.logo-wrap{display:flex;align-items:center;gap:11px;text-decoration:none}
+.logo-name{font-family:'Playfair Display',Georgia,serif;font-size:16px;font-weight:700;color:var(--navy);line-height:1.1}
+.logo-tag{font-size:8.5px;color:var(--gold-m);font-weight:600;letter-spacing:2px;text-transform:uppercase;margin-top:2px}
+.call-btn{background:var(--navy);color:#fff;font-size:12.5px;font-weight:600;padding:10px 16px;border-radius:50px;text-decoration:none;display:flex;align-items:center;gap:6px;white-space:nowrap}
+.call-btn svg{width:13px;height:13px}
+
+.hero{background:var(--navy);position:relative;padding:56px 26px 64px}
+.hero::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse at 90% 10%,rgba(212,146,15,.14) 0%,transparent 50%);pointer-events:none}
+.hero-ring{position:absolute;right:-60px;top:-60px;width:280px;height:280px;border-radius:50%;border:1px solid rgba(240,180,41,.1);pointer-events:none}
+.hi{position:relative;z-index:1}
+.h-label{display:inline-flex;align-items:center;gap:9px;font-size:9.5px;font-weight:700;letter-spacing:3px;text-transform:uppercase;color:var(--gold-b);margin-bottom:22px;animation:fup .4s ease both}
+.h-label::before,.h-label::after{content:'';height:1px;width:20px;background:rgba(240,180,41,.35)}
+.hero h1{font-family:'Playfair Display',Georgia,serif;color:#fff;margin-bottom:4px;animation:fup .4s ease .1s both}
+.line1{font-size:18px;font-style:italic;color:rgba(255,255,255,.6);display:block;margin-bottom:6px}
+.line2{font-size:52px;font-weight:900;display:block;letter-spacing:-1.5px;line-height:.95}
+.line3{font-size:52px;font-weight:900;display:block;letter-spacing:-1.5px;line-height:.95;color:var(--gold-b)}
+.line4{font-size:17px;font-style:italic;color:rgba(255,255,255,.5);display:block;margin-top:10px}
+.htrust{display:flex;align-items:center;gap:8px;margin-top:22px;margin-bottom:14px;animation:fup .4s ease .2s both}
+.htl{height:1px;flex:1;background:rgba(255,255,255,.08)}
+.htb{display:inline-flex;align-items:center;gap:6px;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.12);border-radius:50px;padding:7px 14px;font-size:11px;color:rgba(255,255,255,.75);font-weight:500;white-space:nowrap}
+.sg{color:var(--gold-b)}
+.h-sub{font-size:14px;color:rgba(255,255,255,.5);line-height:1.75;margin-bottom:34px;font-weight:300;animation:fup .4s ease .25s both}
+.h-ctas{display:flex;flex-direction:column;gap:12px;animation:fup .4s ease .32s both}
+.cta-gold{background:linear-gradient(135deg,var(--gold) 0%,var(--gold-b) 100%);color:var(--navy);font-size:14.5px;font-weight:700;padding:17px 26px;border-radius:50px;text-decoration:none;text-align:center;display:flex;align-items:center;justify-content:center;gap:8px}
+.cta-ghost{color:rgba(255,255,255,.72);font-size:13.5px;font-weight:500;padding:14px 26px;border-radius:50px;border:1px solid rgba(255,255,255,.15);text-decoration:none;text-align:center;display:flex;align-items:center;justify-content:center;gap:8px}
+
+.gstrip{background:#fff;border-bottom:1px solid var(--border);padding:16px 20px;display:flex;align-items:center;justify-content:space-between;gap:14px}
+.grating{display:flex;align-items:center;gap:10px}
+.gico{width:30px;height:30px;flex-shrink:0}
+.gscore{font-family:'Playfair Display',Georgia,serif;font-size:30px;font-weight:700;color:var(--navy);line-height:1}
+.stars{font-size:15px;color:#f59e0b;letter-spacing:1px}
+.gdiv{width:1px;height:36px;background:var(--border);flex-shrink:0}
+.gfacts{display:flex;flex-direction:column;gap:5px}
+.gfact{font-size:11.5px;color:var(--ts);display:flex;align-items:center;gap:6px}
+.gfact svg{width:12px;height:12px;color:var(--gold-m);flex-shrink:0}
+
+.metrics{background:var(--navy);display:grid;grid-template-columns:repeat(4,1fr)}
+.met{padding:18px 6px;text-align:center;border-right:1px solid rgba(255,255,255,.07)}.met:last-child{border-right:none}
+.mnum{font-family:'Playfair Display',Georgia,serif;font-size:24px;font-weight:700;color:#fff;line-height:1;display:block}
+.mnum span{color:var(--gold-b)}
+.mlbl{font-size:8.5px;font-weight:600;color:rgba(255,255,255,.4);text-transform:uppercase;letter-spacing:1px;display:block;margin-top:4px}
+
+.eyebrow{font-size:9.5px;font-weight:700;letter-spacing:3px;text-transform:uppercase;color:var(--gold-m);display:block;margin-bottom:10px}
+h2.hl{font-family:'Playfair Display',Georgia,serif;font-size:34px;font-weight:700;color:var(--navy);line-height:1.1;letter-spacing:-.3px}
+h2.hl em{font-style:italic;color:var(--gold-m)}
+
+.intro{background:var(--off);padding:52px 26px}
+.intro p{font-size:15px;color:var(--ts);line-height:1.8;margin-top:14px;font-weight:300}
+.intro p strong{color:var(--navy);font-weight:600}
+.iquote{border-left:3px solid var(--gold-m);padding:15px 18px;background:#fff;border-radius:0 10px 10px 0;margin-top:22px}
+.iquote p{font-family:'Playfair Display',Georgia,serif;font-size:19px;color:var(--navy);font-style:italic;line-height:1.5;margin:0}
+.iquote cite{display:block;font-size:10.5px;color:var(--gold-m);font-style:normal;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;margin-top:9px}
+.enote{background:var(--gold-p);border:1px solid #f0d48a;border-radius:10px;padding:13px 16px;margin-top:18px;display:flex;align-items:flex-start;gap:10px}
+.enote svg{width:17px;height:17px;flex-shrink:0;color:var(--gold);margin-top:1px}
+.enote p{font-size:12.5px;color:#7a5a00;line-height:1.6;margin:0}
+.enote p strong{color:#5a3e00;font-weight:600}
+
+.services{background:#fff;padding:52px 0}
+.sec-head{padding:0 26px 28px}
+.slist{display:flex;flex-direction:column}
+.srow{display:flex;align-items:flex-start;border-top:1px solid var(--border);padding:24px 26px;gap:16px;text-decoration:none;color:inherit}
+.srow:last-child{border-bottom:1px solid var(--border)}
+.snum{font-family:'Playfair Display',Georgia,serif;font-size:13px;font-weight:700;color:var(--gold-m);flex-shrink:0;padding-top:2px;width:24px}
+.sico{width:48px;height:48px;background:var(--stone);border-radius:12px;display:flex;align-items:center;justify-content:center;flex-shrink:0}
+.sico svg{width:22px;height:22px}
+.sc{flex:1}
+.sc h3{font-family:'Playfair Display',Georgia,serif;font-size:20px;font-weight:700;color:var(--navy);margin-bottom:4px}
+.sc p{font-size:13px;color:var(--ts);line-height:1.6;font-weight:300}
+.stags{display:flex;flex-wrap:wrap;gap:5px;margin-top:9px}
+.stag{font-size:10px;font-weight:600;color:var(--navy);background:var(--stone);padding:3px 9px;border-radius:20px}
+.sarr{color:#ccc;font-size:20px;align-self:center;flex-shrink:0}
+
+.emerg{margin:6px 20px;background:linear-gradient(140deg,var(--navy) 0%,var(--navy-m) 100%);border-radius:20px;padding:30px 24px;position:relative}
+.embadge{display:inline-flex;align-items:center;gap:6px;background:rgba(239,68,68,.14);border:1px solid rgba(239,68,68,.25);border-radius:50px;padding:5px 13px;font-size:9px;font-weight:700;color:#f87171;letter-spacing:2.5px;text-transform:uppercase;margin-bottom:14px}
+.embadge::before{content:'●';font-size:7px;animation:blink 1.5s infinite}
+.emerg h3{font-family:'Playfair Display',Georgia,serif;font-size:30px;font-weight:700;color:#fff;line-height:1.1;margin-bottom:10px}
+.emerg h3 em{color:var(--gold-b);font-style:italic}
+.emerg p{font-size:13.5px;color:rgba(255,255,255,.55);line-height:1.7;margin-bottom:22px;font-weight:300}
+.emcall{display:flex;align-items:center;justify-content:center;gap:9px;background:linear-gradient(135deg,var(--gold) 0%,var(--gold-b) 100%);color:var(--navy);font-size:15px;font-weight:700;padding:16px;border-radius:50px;text-decoration:none}
+
+.why{background:var(--stone);padding:52px 26px}
+.why-head{margin-bottom:28px}
+.wi{display:flex;align-items:flex-start;gap:15px;padding:17px 0;border-bottom:1px solid var(--border)}
+.wi:first-of-type{border-top:1px solid var(--border)}
+.wiw{width:42px;height:42px;background:var(--navy);border-radius:10px;display:flex;align-items:center;justify-content:center;flex-shrink:0}
+.wiw svg{width:18px;height:18px}
+.wc h4{font-size:14px;font-weight:600;color:var(--navy);margin-bottom:3px}
+.wc p{font-size:13px;color:var(--ts);line-height:1.55;font-weight:300}
+
+.reviews{background:#fff;padding:52px 26px}
+.rev-head{margin-bottom:28px}
+.rcards{display:flex;flex-direction:column;gap:16px}
+.rcard{background:var(--off);border:1px solid var(--border);border-radius:16px;padding:22px 20px}
+.rh{display:flex;align-items:center;gap:12px;margin-bottom:14px}
+.rav{width:40px;height:40px;background:var(--navy);border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:13px;color:var(--gold-b);font-weight:700;flex-shrink:0}
+.rname{font-size:13.5px;font-weight:600;color:var(--navy);line-height:1}
+.rloc{font-size:11px;color:var(--tm);margin-top:3px}
+.rtext{font-family:'Playfair Display',Georgia,serif;font-size:17.5px;color:var(--navy);line-height:1.6;font-style:italic}
+
+.area{background:var(--navy);padding:48px 26px;text-align:center}
+.area .eyebrow{color:var(--gold-b)}
+.area h2{font-family:'Playfair Display',Georgia,serif;font-size:32px;font-weight:700;color:#fff;margin-bottom:10px}
+.area h2 em{color:var(--gold-b);font-style:italic}
+.area-sub{font-size:13px;color:rgba(255,255,255,.45);margin-bottom:26px;font-weight:300;line-height:1.6}
+.atags{display:flex;flex-wrap:wrap;gap:8px;justify-content:center}
+.atag{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.1);border-radius:50px;padding:7px 15px;font-size:12px;color:rgba(255,255,255,.68)}
+
+.cta-sec{background:linear-gradient(160deg,var(--gold-p) 0%,#fff 55%);padding:56px 26px;text-align:center;border-top:1px solid #eddfc8}
+.cta-sec h2{font-family:'Playfair Display',Georgia,serif;font-size:38px;font-weight:700;color:var(--navy);line-height:1.08;margin-bottom:10px}
+.cta-sec h2 em{color:var(--gold-m);font-style:italic}
+.cta-sec>p{font-size:14px;color:var(--ts);margin-bottom:24px;line-height:1.75;font-weight:300}
+.est-info{background:#fff;border:1px solid var(--border);border-radius:12px;padding:14px 16px;margin-bottom:26px;text-align:left}
+.erow{display:flex;align-items:center;gap:11px;padding:8px 0}
+.erow:not(:last-child){border-bottom:1px solid var(--border)}
+.epill{font-size:9.5px;font-weight:700;padding:3px 10px;border-radius:20px;white-space:nowrap;flex-shrink:0}
+.epill.free{background:#dcfce7;color:#15803d}.epill.fee{background:#fef9c3;color:#854d0e}
+.erow p{font-size:12.5px;color:var(--ts);line-height:1.5}
+.cprimary{background:var(--navy);color:#fff;font-size:15px;font-weight:700;padding:18px 26px;border-radius:50px;text-decoration:none;display:flex;align-items:center;justify-content:center;gap:9px}
+.cnote{margin-top:22px;font-size:10.5px;color:var(--tm);display:flex;align-items:center;justify-content:center;gap:8px}
+.cnote::before,.cnote::after{content:'';flex:1;height:1px;background:var(--border);max-width:44px}
+
+.mapsec{background:var(--off);border-top:1px solid var(--border)}
+.mapsec-head{padding:40px 26px 26px}
+.map-addr{display:flex;align-items:center;gap:7px;font-size:13px;color:var(--ts);margin-top:12px}
+.map-addr svg{color:var(--gold-m);flex-shrink:0}
+.map-dir-btn{display:inline-flex;align-items:center;gap:7px;margin-top:16px;background:var(--navy);color:#fff;font-size:13px;font-weight:600;padding:12px 22px;border-radius:50px;text-decoration:none}
+.map-tap{display:block;width:100%;text-decoration:none;border-top:1px solid var(--border);margin-top:26px}
+.map-tap svg{display:block;width:100%;height:auto}
+
+footer{background:#fff;border-top:1px solid var(--border);padding:36px 26px 50px}
+.flogo-row{display:flex;align-items:center;gap:12px;margin-bottom:20px;padding-bottom:20px;border-bottom:1px solid var(--border)}
+.fbrand{font-family:'Playfair Display',Georgia,serif;font-size:15px;color:var(--navy);font-weight:700;line-height:1}
+.ftag{font-size:8.5px;color:var(--gold-m);font-weight:600;letter-spacing:2px;text-transform:uppercase;margin-top:3px}
+.fgrid{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-bottom:22px;padding-bottom:20px;border-bottom:1px solid var(--border)}
+.fcol h5{font-size:9px;font-weight:700;color:var(--gold-m);letter-spacing:2.5px;text-transform:uppercase;margin-bottom:10px}
+.fcol a,.fcol p{font-size:13px;color:var(--ts);text-decoration:none;line-height:2.1;display:block;font-weight:300}
+.fcol a:hover{color:var(--navy)}.emerg-hrs{color:var(--navy)!important;font-weight:600!important}
+.fbot{text-align:center;font-size:10.5px;color:var(--tm);line-height:2}
+</style>
+</head>
+<body>
+
+<svg style="display:none">
+<symbol id="ph" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.5" d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></symbol>
+</svg>
+
+<div class="ribbon">
+  <div class="ribbon-left">
+    <span class="rdot"></span>
+    <span class="ribbon-hours">Office: Mon–Sat 8am–5pm</span>
+    <span class="ribbon-sep">·</span>
+    <span class="ribbon-emerg">24/7 Emergencies</span>
+  </div>
+  <a href="tel:+12242845595"><svg width="11" height="11"><use href="#ph"/></svg>(224) 284-5595</a>
+</div>
+
+<header>
+  <a href="/" class="logo-wrap">
+    <img src="data:image/png;base64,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" width="46" height="46" alt="Gurnee Electric Logo" style="flex-shrink:0;object-fit:contain">
+    <div>
+      <div class="logo-name">Gurnee Electric</div>
+      <div class="logo-tag">Licensed &amp; Insured · Est. 2010</div>
+    </div>
+  </a>
+  <a href="tel:+12242845595" class="call-btn"><svg width="13" height="13"><use href="#ph"/></svg>Call Now</a>
+</header>
+
+<section class="hero">
+  <div class="hero-ring"></div>
+  <div class="hi">
+    <div class="h-label">Residential · Commercial · Industrial</div>
+    <h1>
+      <span class="line1">Lake County's</span>
+      <span class="line2">Trusted</span>
+      <span class="line3">Electricians.</span>
+      <span class="line4">Licensed · Insured · Family Owned</span>
+    </h1>
+    <div class="htrust">
+      <div class="htl"></div>
+      <div class="htb"><span class="sg">★</span> 4.9 Google · 15+ Yrs · Est. 2010</div>
+      <div class="htl"></div>
+    </div>
+    <p class="h-sub">From a single outlet to a full industrial facility — Gurnee Electric delivers expert electrical work across all of Lake County, IL. Safe. Code-compliant. Built to last.</p>
+    <div class="h-ctas">
+      <a href="tel:+12242845595" class="cta-gold"><svg width="16" height="16"><use href="#ph"/></svg>Call (224) 284-5595</a>
+      <a href="#services" class="cta-ghost"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg>Explore Our Services</a>
+    </div>
+  </div>
+</section>
+
+<div class="gstrip">
+  <div class="grating">
+    <svg class="gico" viewBox="0 0 48 48"><path fill="#4285F4" d="M44.5 20H24v8.5h11.7C34.2 33.2 29.7 36 24 36c-6.6 0-12-5.4-12-12s5.4-12 12-12c3 0 5.8 1.1 7.9 3l6-6C34.5 6.5 29.5 4 24 4 12.9 4 4 12.9 4 24s8.9 20 20 20c11 0 19.7-7.7 19.7-20 0-1.3-.1-2.7-.2-4z"/><path fill="#34A853" d="M6.3 14.7l7 5.1C15.1 16.3 19.2 13 24 13c3 0 5.8 1.1 7.9 3l6-6C34.5 6.5 29.5 4 24 4 16.2 4 9.5 8.5 6.3 14.7z"/><path fill="#FBBC05" d="M24 44c5.4 0 10.3-1.9 14.1-5l-6.5-5.5C29.5 35.3 27 36 24 36c-5.6 0-10.2-3.8-11.7-9l-7 5.4C8.8 39.5 15.9 44 24 44z"/><path fill="#EA4335" d="M44.5 20H24v8.5h11.7c-.9 2.8-2.8 5.1-5.3 6.6l6.5 5.5C41 37.1 44.5 31 44.5 24c0-1.3-.1-2.7-.2-4z"/></svg>
+    <div class="gscore">4.9</div>
+    <div class="stars">★★★★★</div>
+  </div>
+  <div class="gdiv"></div>
+  <div class="gfacts">
+    <div class="gfact"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>IL Licensed &amp; Insured</div>
+    <div class="gfact"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/></svg>Family Owned · Est. 2010</div>
+    <div class="gfact"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>24/7 Emergency Service</div>
+  </div>
+</div>
+
+<div class="metrics">
+  <div class="met"><span class="mnum">15<span>+</span></span><span class="mlbl">Yrs. Est.</span></div>
+  <div class="met"><span class="mnum">4.9<span>★</span></span><span class="mlbl">Google</span></div>
+  <div class="met"><span class="mnum">24<span>/7</span></span><span class="mlbl">Emergency</span></div>
+  <div class="met"><span class="mnum"><span>IL</span></span><span class="mlbl">Licensed</span></div>
+</div>
+
+<section class="intro">
+  <span class="eyebrow">Who We Are</span>
+  <h2 class="hl">Built on <em>Trust.</em><br/>Wired for Excellence.</h2>
+  <p>Gurnee Electric is a <strong>family-owned electrical contractor</strong> serving all of Lake County, IL. Whether it's a home, a retail space, or an industrial facility — every job gets the same care we'd give our own property.</p>
+  <p>Our master-licensed team brings <strong>15+ years of expertise</strong> to residential, commercial, and industrial projects. We show up on time, price honestly, and stand behind every job.</p>
+  <div class="iquote"><p>"We treat every building as if it were our own — because it could be."</p><cite>— The Gurnee Electric Family</cite></div>
+  <div class="enote">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16" stroke-width="2.5"/></svg>
+    <p><strong>Gurnee, IL residents:</strong> Free estimates on all projects. A small trip fee applies outside Gurnee — always disclosed upfront.</p>
+  </div>
+</section>
+
+<section class="services" id="services">
+  <div class="sec-head">
+    <span class="eyebrow">What We Do</span>
+    <h2 class="hl">Expert Services,<br/><em>Done Right.</em></h2>
+  </div>
+  <div class="slist">
+    <a href="#contact" class="srow"><span class="snum">01</span><div class="sico"><svg viewBox="0 0 24 24" fill="none" stroke="#0c1e3a" stroke-width="1.8"><path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg></div><div class="sc"><h3>Residential Electrical</h3><p>Complete home electrical — wiring, outlets, lighting, and upgrades to code.</p><div class="stags"><span class="stag">Rewiring</span><span class="stag">Outlets</span><span class="stag">Fixtures</span><span class="stag">Smart Home</span></div></div><span class="sarr">›</span></a>
+    <a href="#contact" class="srow"><span class="snum">02</span><div class="sico"><svg viewBox="0 0 24 24" fill="none" stroke="#0c1e3a" stroke-width="1.8"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 7V5a2 2 0 00-2-2h-4a2 2 0 00-2 2v2"/></svg></div><div class="sc"><h3>Commercial Electrical</h3><p>Offices, retail, warehouses — code-compliant builds and retrofits on time, on budget.</p><div class="stags"><span class="stag">Offices</span><span class="stag">Retail</span><span class="stag">Warehouses</span><span class="stag">Build-Out</span></div></div><span class="sarr">›</span></a>
+    <a href="#contact" class="srow"><span class="snum">03</span><div class="sico"><svg viewBox="0 0 24 24" fill="none" stroke="#0c1e3a" stroke-width="1.8"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M7 8h.01M11 8h6M7 12h.01M11 12h4"/></svg></div><div class="sc"><h3>Industrial Electrical</h3><p>High-demand facilities, machinery circuits, 3-phase power, large-scale installations.</p><div class="stags"><span class="stag">3-Phase</span><span class="stag">Machinery</span><span class="stag">Facilities</span><span class="stag">High-Voltage</span></div></div><span class="sarr">›</span></a>
+    <a href="#contact" class="srow"><span class="snum">04</span><div class="sico"><svg viewBox="0 0 24 24" fill="none" stroke="#0c1e3a" stroke-width="1.8"><rect x="5" y="2" width="14" height="20" rx="2"/><line x1="12" y1="18" x2="12.01" y2="18" stroke-width="2.5" stroke-linecap="round"/><path d="M9 6h6M9 10h6M9 14h4"/></svg></div><div class="sc"><h3>Panel Upgrades</h3><p>Modernize your panel for safety and capacity — residential and commercial.</p><div class="stags"><span class="stag">Residential</span><span class="stag">Commercial</span><span class="stag">100→200A</span><span class="stag">200→400A</span></div></div><span class="sarr">›</span></a>
+  </div>
+</section>
+
+<div class="emerg">
+  <div class="embadge">Live Emergency Line</div>
+  <h3>Electrical<br/><em>Emergency?</em></h3>
+  <p>Sparks, power loss, or burning smell — we respond around the clock, every day of the year.</p>
+  <a href="tel:+12242845595" class="emcall"><svg width="17" height="17"><use href="#ph"/></svg>Call (224) 284-5595 — We Answer 24/7</a>
+</div>
+
+<section class="why">
+  <div class="why-head"><span class="eyebrow">Why Gurnee Electric</span><h2 class="hl">The Difference<br/><em>Is in the Details.</em></h2></div>
+  <div class="wi"><div class="wiw"><svg viewBox="0 0 24 24" fill="none" stroke="#f0b429" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div><div class="wc"><h4>IL Master-Licensed &amp; Fully Insured</h4><p>Every technician is a licensed master electrician. Your property is fully protected.</p></div></div>
+  <div class="wi"><div class="wiw"><svg viewBox="0 0 24 24" fill="none" stroke="#f0b429" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg></div><div class="wc"><h4>On Time, Every Time</h4><p>We respect your schedule — arrive when promised and finish on time.</p></div></div>
+  <div class="wi"><div class="wiw"><svg viewBox="0 0 24 24" fill="none" stroke="#f0b429" stroke-width="2"><line x1="12" y1="1" x2="12" y2="23"/><path d="M17 5H9.5a3.5 3.5 0 000 7h5a3.5 3.5 0 010 7H6"/></svg></div><div class="wc"><h4>Honest, Upfront Pricing</h4><p>No hidden fees. You know the full cost before any work begins.</p></div></div>
+  <div class="wi"><div class="wiw"><svg viewBox="0 0 24 24" fill="none" stroke="#f0b429" stroke-width="2"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 00-3-3.87M16 3.13a4 4 0 010 7.75"/></svg></div><div class="wc"><h4>Family-Owned, Community First</h4><p>Gurnee-based and invested in keeping Lake County safe and powered.</p></div></div>
+  <div class="wi"><div class="wiw"><svg viewBox="0 0 24 24" fill="none" stroke="#f0b429" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg></div><div class="wc"><h4>Clean Jobsite, Always</h4><p>We protect your space and clean up completely before we leave.</p></div></div>
+</section>
+
+<section class="reviews">
+  <div class="rev-head"><span class="eyebrow">What Clients Say</span><h2 class="hl">Real Reviews from<br/><em>Real Clients.</em></h2></div>
+  <div class="rcards">
+    <article class="rcard"><div class="rh"><div class="rav">MR</div><div><div class="rname">Mike R.</div><div class="rloc">Gurnee, IL · Google Review</div></div></div><div class="stars" style="margin-bottom:10px">★★★★★</div><p class="rtext">"Gurnee Electric upgraded our entire panel the same week we called. Clean, professional, and exactly what they quoted."</p></article>
+    <article class="rcard"><div class="rh"><div class="rav">SL</div><div><div class="rname">Sarah L.</div><div class="rloc">Waukegan, IL · Google Review</div></div></div><div class="stars" style="margin-bottom:10px">★★★★★</div><p class="rtext">"Came out at 10pm for an emergency and had our power restored in two hours. I won't use anyone else."</p></article>
+    <article class="rcard"><div class="rh"><div class="rav">DK</div><div><div class="rname">David K.</div><div class="rloc">Vernon Hills, IL · Google Review</div></div></div><div class="stars" style="margin-bottom:10px">★★★★★</div><p class="rtext">"Full commercial buildout — three phases, permits, inspections. Everything was flawless. Highly recommend."</p></article>
+  </div>
+</section>
+
+<section class="area">
+  <span class="eyebrow">Coverage</span>
+  <h2>Serving All of<br/><em>Lake County, IL</em></h2>
+  <p class="area-sub">Licensed electricians on call across every community in Lake County.</p>
+  <div class="atags">
+    <span class="atag">Gurnee</span><span class="atag">Waukegan</span><span class="atag">Libertyville</span><span class="atag">Vernon Hills</span><span class="atag">Mundelein</span><span class="atag">Zion</span><span class="atag">Round Lake</span><span class="atag">Antioch</span><span class="atag">Lake Bluff</span><span class="atag">Lake Forest</span><span class="atag">+ All Lake County</span>
+  </div>
+</section>
+
+<section class="cta-sec" id="contact">
+  <span class="eyebrow">Get Started</span>
+  <h2>Ready to Get<br/><em>It Done Right?</em></h2>
+  <p>Call us today — residential, commercial, or industrial. Expert work, honest pricing, every time.</p>
+  <div class="est-info">
+    <div class="erow"><span class="epill free">FREE</span><p>Estimates for Gurnee, IL residents</p></div>
+    <div class="erow"><span class="epill fee">Small Fee</span><p>Estimates outside Gurnee — always disclosed before your visit</p></div>
+  </div>
+  <a href="tel:+12242845595" class="cprimary"><svg width="16" height="16"><use href="#ph"/></svg>Call (224) 284-5595</a>
+  <p class="cnote">IL Licensed · Fully Insured · Family Owned · Gurnee, IL 60031</p>
+</section>
+
+<section class="mapsec">
+  <div class="mapsec-head">
+    <span class="eyebrow">Find Us</span>
+    <h2 class="hl">Our Shop &amp;<br/><em>Headquarters</em></h2>
+    <div class="map-addr"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>101 Ambrogio Dr, Unit G &nbsp;·&nbsp; Gurnee, IL 60031</div>
+    <a class="map-dir-btn" href="https://www.google.com/maps/dir/?api=1&destination=101+Ambrogio+Dr+Unit+G+Gurnee+IL+60031" target="_blank" rel="noopener"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polygon points="3 11 22 2 13 21 11 13 3 11"/></svg>Get Directions</a>
+  </div>
+  <a class="map-tap" href="https://www.google.com/maps/search/101+Ambrogio+Dr+Unit+G+Gurnee+IL+60031" target="_blank" rel="noopener">
+    <svg viewBox="0 0 430 220" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:auto;display:block">
+      <rect width="430" height="220" fill="#e8e3da"/>
+      <rect x="0" y="98" width="430" height="16" fill="#fff" opacity=".75"/>
+      <rect x="0" y="60" width="430" height="8" fill="#fff" opacity=".45"/>
+      <rect x="0" y="152" width="430" height="8" fill="#fff" opacity=".45"/>
+      <rect x="196" y="0" width="16" height="220" fill="#fff" opacity=".75"/>
+      <rect x="100" y="0" width="8" height="220" fill="#fff" opacity=".45"/>
+      <rect x="322" y="0" width="8" height="220" fill="#fff" opacity=".45"/>
+      <rect x="110" y="68" width="78" height="22" rx="3" fill="#cfc9c0" opacity=".7"/>
+      <rect x="110" y="116" width="78" height="28" rx="3" fill="#cfc9c0" opacity=".7"/>
+      <rect x="214" y="68" width="100" height="22" rx="3" fill="#cfc9c0" opacity=".7"/>
+      <rect x="214" y="116" width="46" height="28" rx="3" fill="#cfc9c0" opacity=".7"/>
+      <rect x="268" y="116" width="46" height="28" rx="3" fill="#cfc9c0" opacity=".7"/>
+      <rect x="330" y="68" width="90" height="36" rx="3" fill="#cfc9c0" opacity=".55"/>
+      <rect x="10" y="68" width="82" height="36" rx="3" fill="#cfc9c0" opacity=".55"/>
+      <rect x="10" y="116" width="82" height="28" rx="3" fill="#cfc9c0" opacity=".55"/>
+      <ellipse cx="204" cy="114" rx="11" ry="5" fill="rgba(0,0,0,.18)"/>
+      <path d="M204 62C187 62 174 75 174 90C174 110 204 128 204 128C204 128 234 110 234 90C234 75 221 62 204 62Z" fill="#0c1e3a"/>
+      <circle cx="204" cy="90" r="10" fill="#f0b429"/>
+      <circle cx="204" cy="90" r="4" fill="#0c1e3a"/>
+      <rect x="120" y="134" width="168" height="34" rx="7" fill="#fff" opacity=".96"/>
+      <text x="204" y="149" text-anchor="middle" font-family="system-ui,Arial,sans-serif" font-size="10.5" font-weight="700" fill="#0c1e3a">Gurnee Electric</text>
+      <text x="204" y="163" text-anchor="middle" font-family="system-ui,Arial,sans-serif" font-size="9.5" fill="#4a5568">101 Ambrogio Dr, Unit G</text>
+      <rect x="0" y="192" width="430" height="28" fill="rgba(12,30,58,.07)"/>
+      <text x="215" y="211" text-anchor="middle" font-family="system-ui,Arial,sans-serif" font-size="11" fill="#0c1e3a" opacity=".6">↗  Tap to open in Google Maps</text>
+    </svg>
+  </a>
+</section>
+
+<footer>
+  <div class="flogo-row">
+    <img src="data:image/png;base64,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" width="40" height="40" alt="Gurnee Electric Logo" style="flex-shrink:0;object-fit:contain">
+    <div><div class="fbrand">Gurnee Electric</div><div class="ftag">Licensed · Insured · Est. 2010</div></div>
+  </div>
+  <div class="fgrid">
+    <div class="fcol"><h5>Contact</h5><a href="tel:+12242845595">(224) 284-5595</a><a href="mailto:gurnee.electric@icloud.com">gurnee.electric@icloud.com</a><p>101 Ambrogio Dr, Unit G</p><p>Gurnee, IL 60031</p></div>
+    <div class="fcol"><h5>Services</h5><a href="#services">Residential</a><a href="#services">Commercial</a><a href="#services">Industrial</a><a href="#services">Panel Upgrades</a><a href="tel:+12242845595">24/7 Emergency</a></div>
+    <div class="fcol"><h5>Company</h5><a href="#">About Us</a><a href="#">Reviews</a><a href="#">Service Area</a></div>
+    <div class="fcol"><h5>Hours</h5><p>Mon–Sat: 8am–5pm</p><p>Sun: Closed</p><p class="emerg-hrs">Emergencies: 24/7</p></div>
+  </div>
+  <div class="fbot"><p>© 2025 Gurnee Electric. All rights reserved.</p><p>Illinois Licensed Electrical Contractor · Lake County, IL</p></div>
+</footer>
+
+</body>
+</html>
